@@ -1,0 +1,36 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+flaskenv/
+fastapienv/
+djangoenv/
+
+tests/
+pytest.ini
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local databases
+*.sqlite3
+
+# Logs
+*.log
